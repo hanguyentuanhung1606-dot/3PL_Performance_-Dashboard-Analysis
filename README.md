@@ -5,7 +5,6 @@
 ![Orders](https://img.shields.io/badge/Dataset-95,999_Real_Orders-1B365D?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/Excel-700_Live_Formulas_%26_What--If_Simulator-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-Executive_Control_Tower_%26_DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Impact](https://img.shields.io/badge/Simulated_Impact-+4.0_pp_SLA_%7C_-3,811_Late_Orders-0D9488?style=for-the-badge)
 
 </div>
 
